@@ -1,6 +1,10 @@
 {
   "urls": [
     {
+      "name": "老皮推薦｜王二小合併版",
+      "url": "https://raw.githubusercontent.com/grappeli/Iptv/main/Vod_Merged.json"
+    },
+    {
       "name": "老皮推薦（原本四個來源）",
       "url": "https://raw.githubusercontent.com/grappeli/Iptv/main/Vod_Original.json"
     },
