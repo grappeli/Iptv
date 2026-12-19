@@ -1,0 +1,15 @@
+{
+  "sites": [
+    {
+      "key": "laopi_authorized_demo",
+      "name": "老皮｜自製爬蟲測試",
+      "type": 3,
+      "api": "./spider_demo/authorized.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ],
+  "lives": [],
+  "parses": []
+}
