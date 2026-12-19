@@ -1,11 +1,7 @@
 {
   "urls": [
     {
-      "name": "老皮推薦｜王二小合併版",
-      "url": "https://raw.githubusercontent.com/grappeli/Iptv/main/Vod_Merged.json"
-    },
-    {
-      "name": "老皮推薦（原本四個來源）",
+      "name": "老皮推薦",
       "url": "https://raw.githubusercontent.com/grappeli/Iptv/main/Vod_Original.json"
     },
     {
@@ -19,6 +15,10 @@
     {
       "name": "小虎斑（測試）",
       "url": "http://hb.小虎斑.site:25252/仅供测试"
+    },
+    {
+      "name": "合併版（備用）",
+      "url": "https://raw.githubusercontent.com/grappeli/Iptv/main/Vod_Merged.json"
     }
   ]
 }
