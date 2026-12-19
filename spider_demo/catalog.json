@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "bbb",
+      "title": "Big Buck Bunny",
+      "category": "open-film",
+      "year": "2008",
+      "description": "Blender Foundation / Peach open movie. Creative Commons Attribution 3.0. Official project: https://peach.blender.org/",
+      "episodes": [
+        {
+          "id": "bbb-full",
+          "title": "全片",
+          "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ]
+    }
+  ]
+}
